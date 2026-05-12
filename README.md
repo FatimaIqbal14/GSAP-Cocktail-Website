@@ -1,16 +1,55 @@
-# React + Vite
+# 🍸 GSAP Cocktail Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, scroll-driven cocktail landing page built with **React**, **GSAP**, **Tailwind CSS**, and **Vite**.  
+This project is inspired by advanced animation techniques including scroll-triggered storytelling, pinned sections, and cinematic transitions.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 📋 Table of Contents
+- 🤖 Introduction  
+- ⚙️ Tech Stack  
+- 🔋 Features  
+- 🤸 Quick Start  
+- 🚀 Project Structure  
+- 🔗 Assets  
+- 🚨 Credits  
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🤖 Introduction
 
-## Expanding the ESLint configuration
+This project is a fully animated cocktail-themed website built using **GSAP ScrollTrigger** and **React**.  
+It focuses on creating immersive scroll-based experiences such as:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Split text reveals  
+- Parallax scrolling  
+- Pinned animations  
+- Scroll-synced sections  
+- Masking effects  
+- Custom carousel animations  
+
+The goal is to practice advanced frontend animation and build production-level UI interactions.
+
+---
+
+## ⚙️ Tech Stack
+
+- ⚛️ React – Component-based UI architecture  
+- 🎞️ GSAP – Advanced animations and ScrollTrigger  
+- 🎨 Tailwind CSS – Utility-first styling  
+- ⚡ Vite – Fast development and build tool  
+
+---
+
+## 🔋 Features
+
+- ✨ SplitText-style text animations  
+- 📜 ScrollTrigger-based animations  
+- 🧲 Pinned scroll sections  
+- 🌄 Parallax scrolling effects  
+- 🎥 Scroll-synced visual transitions  
+- 🖼️ Image masking animations  
+- 🎠 Custom animated carousel  
+- 📱 Fully responsive design  
+- ⚡ Smooth performance optimized animations
+  
